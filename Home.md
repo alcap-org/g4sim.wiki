@@ -84,49 +84,7 @@ Here are the generators we currently have:
 	gen_mum_up      # Generate muon from upstream before MuPC
 	gen_gam_tgt     # Generate gamma from target position
 
-In the example above, we used gen_gam_tgt. The file for this is given below, where many things are self-explanatory
-
-```
-        PhysicsList: QGSP_BERT
-
-#General setting
-        Type:      simple #(simple/stable/ion)
-        Particle:  gamma #(e+/e-/deuteron/chargedgeantino/gamma/...)
-
-#Default Direction
-#                  Theta    Phi
-#                  deg      deg
-#       Direction: 0        180
-#       ThetaSpread:        1.71887
-#       PhiSpread:          180
-#Default Momentum Amplitude
-#                    MeV
-#       MomAmp:      0.12178
-#       MomAmp:      0.2447
-#       MomAmp:      0.34427
-#       MomAmp:      0.7789
-#       MomAmp:      0.96401
-#       MomAmp:      1.08578
-        MomAmp:      1.40795
-#Default Position     x    y   z
-#                         mm   mm  mm
-        Position:         0    0   0
-        PosSpread:        100  100 100
-#       PosLimit:         17.5
-
-        RandMode:       none #(none/root)
-        EnergyMode:     none #(root/histo/none)
-#       PositionMode:   bRand #(uniform/root/none/gRand/uRand)
-        PositionMode:   target #(uniform/root/none/gRand/uRand/target)
-        DirectionMode:  uniform #(none/uniform/histo)
-        ThetaMode:      none #(none/gRand/uRand)
-        PhiMode:        none #(none/gRand/uRand)
-        TimeMode:       none #(none/root)
-        pidMode:        none #(none/root)
-#Default Time
-#                ns
-        Time:    0
-```
+In the example above, we used gen_gam_tgt. You can look in the file and everything should be pretty self-explanatory, however more information can be found [here](Generators).
 
 ### Geometries
 In the above example we used the configure file geometry_1217:
@@ -140,7 +98,7 @@ In the above example we used the configure file geometry_1217:
         PSI             Simple              sub_all/subgeo_1217
 ```
 
-which looks pretty simple, since all the geometry defintions are in ```subgeo_1217```. If you ever need to modify the geometry then look in subgeo_1217.
+which looks pretty simple, since all the geometry defintions are in ```subgeo_1217```. If you ever need to modify the geometry then look in subgeo_1217 and see [here](Geometry) for what everything means.
 
 ### Default Geometries and Generators
 The default geometry is geometry_1217 and the default generator is gen_mum_up (which generates muons upstream of the target). These are defined in ```env.sh```:
