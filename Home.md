@@ -135,6 +135,8 @@ For visualisation, the macro test_vis.mac was used in the above example:
 There are lots of visualisation commands that can be used. Look in the [Geant4 manual](http://geant4.web.cern.ch/geant4/UserDocumentation/UsersGuides/ForApplicationDeveloper/html/ch08.html) or in ```alcap/macros/common/``` for ```vis.mac``` and ```setvis.mac``` for examples.
 
 ### Using the Output
+The output is controlled by the ```configure/output/output_default``` configure file and also the declaration of MonitorSDs in the geometry configure file. See [this](OutputConfiguration) for more information.
+
 An example ROOT macro that counts the number of photons that reach the Germanium detector is located in ```alcap/scripts```.
 
 First, run edit ```test_run.mac``` by commenting out the lines for visualisation (```/control/execute {ALCAPWORKROOT}/macros/test_vis.mac``` and ```/vis/ogl/printEPS```) and setting the simulation to run for 10,000 photons.
