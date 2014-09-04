@@ -1,0 +1,69 @@
+Monte Carlo Output Branches (In Progress)
+============================
+Here are the list of output branches and what they mean:
+
+```
+ M_nHits         = number of hits in entry(?)
+ M_Ox            = ???
+ M_Oy            = ???
+ M_Oz            = ???
+ M_Ot            = ???
+ M_x             = ???
+ M_y             = ???
+ M_z             = ???
+ M_t             = ???
+ M_Opx           = ???
+ M_Opy           = ???
+ M_Opz           = ???
+ M_px            = ???
+ M_py            = ???
+ M_pz            = ???
+ M_ox            = ???
+ M_oy            = ???
+ M_oz            = ???
+ M_ot            = ???
+ M_opx           = ???
+ M_opy           = ???
+ M_opz           = ???
+ M_e             = ???
+ M_edep          = ???
+ M_edepAll       = ???
+ M_stepL         = ???
+ M_volID         = ???
+ M_volName       = ???
+ M_ppid          = ???
+ M_ptid          = ???
+ M_oprocess      = ???
+ M_ovolName      = ???
+ M_tid           = ???
+ M_pid           = ???
+ M_particleName  = names of the particles in this entry
+ M_stopped       = ???
+ M_stop_time     = ???
+ run_num         = run number (the same for all entries in a run)
+ evt_num         = event (AKA entry) number
+ R0              = ???
+ R1              = ???
+ ipx             = ???
+ ipy             = ???
+ ipz             = ???
+ weight          = weight of this event
+ McTruth_nTracks = ???
+ McTruth_pid     = ???
+ McTruth_tid     = ???
+ McTruth_ptid    = ???
+ McTruth_ppid    = ???
+ McTruth_time    = ???
+ McTruth_px      = ???
+ McTruth_py      = ???
+ McTruth_pz      = ???
+ McTruth_e       = ???
+ McTruth_ekin    = ???
+ McTruth_x       = ???
+ McTruth_y       = ???
+ McTruth_z       = ???
+ McTruth_charge  = ???
+ McTruth_particleName = ???
+ McTruth_process = ???
+ McTruth_volume  = ???
+```
