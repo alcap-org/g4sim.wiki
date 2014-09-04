@@ -177,7 +177,28 @@ For visualisation, the macro test_vis.mac was used in the above example:
 There are lots of visualisation commands that can be used. Look in the [Geant4 manual](http://geant4.web.cern.ch/geant4/UserDocumentation/UsersGuides/ForApplicationDeveloper/html/ch08.html) or in ```alcap/macros/common/``` for ```vis.mac``` and ```setvis.mac``` for examples.
 
 ### Using the Output
-TODO
+An example ROOT macro that counts the number of photons that reach the Germanium detector is located in ```alcap/scripts```.
+
+First, run edit ```test_run.mac``` by commenting out the lines for visualisation (```/control/execute {ALCAPWORKROOT}/macros/test_vis.mac``` and ```/vis/ogl/printEPS```) and setting the simulation to run for 10,000 photons.
+
+This shouldn't take too long so once it's done do the following:
+```
+> cd scripts/
+> root -l ExampleROOTMacro.C
+```
+which will print out the number of photons that reached the Germanium:
+```
+root [0] 
+Processing ExampleROOTMacro.C...
+There were 27 photons that reached the Germanium detector out of 10000
+Acceptance = 0.0027
+```
+A list of what the branches mean can be found [here](MC_OutputBranches).
+
+### Simulation Results
+If you run a simulation that will be used by the rest of us, then make a folder in ```alcap/scripts``` and put all your ROOT macros, figures and a Markdown file with an explanation inside so that others can repeat and check your work.
+
+See the example [here](https://github.com/alcap-org/g4sim/tree/master/alcap/scripts/GeCallibration) that we already have.
 
 ### Diagram
 A figure to show how it works:  
