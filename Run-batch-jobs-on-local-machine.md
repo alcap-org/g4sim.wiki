@@ -1,7 +1,20 @@
 Chen provided a tool to run batch jobs. The source code of the script is in ./bin/.
 
 Settings for the batch should be define in a text file, like in:
-https://github.com/alcap-org/g4sim/blob/master/alcap/macros/SiR2.mac
+https://github.com/alcap-org/g4sim/blob/master/alcap/scripts/run_config/Al100_1.09
+```bash
+MAGFIELDCARDROOT = mag/MagField_none
+GENFILEROOT = gen/gen_mu_1.09       -> settings for primary particles
+OUTCARDROOT = output/output_Al100   -> output branches, units, ...
+GEOCARDROOT = geometry_Al100        -> geometry, sensitive detectors
+#macro
+#macro_configure_PreSet
+#Al100.mac
+#run
+run_configure
+5                                   -> number of parallel jobs in each run
+500000                              -> number of events in each job
+```
 
 The path for output should be defined by the environment variable: $MYDATA
 ```bash
