@@ -1,11 +1,16 @@
 * Requirements: geant4 is compiled with Qt support
 * Procedure:
+
   - run g4sim:
-```g4sim```
-  - choose a geometry from the ResetMisc menu, for example SiR2 geometry:
-![choose geo](https://github.com/alcap-org/g4sim/blob/master/docs/gui_choose_geo.png)
-  - the button is defined in: alcap/macros/common/gui.mac
+```bash
+g4sim
 ```
+  - choose a geometry from the ResetMisc menu, for example SiR2 geometry:
+
+![choose geo](https://github.com/alcap-org/g4sim/blob/master/docs/gui_choose_geo.png)
+
+  - the button is defined in: alcap/macros/common/gui.mac
+```bash
 #
 # Run menu :
 /gui/addMenu run Run
