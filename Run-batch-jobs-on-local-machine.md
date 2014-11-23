@@ -16,7 +16,7 @@ Options are explained in: https://github.com/alcap-org/g4sim/blob/master/bin/bg4
 
 The output files will be placed in $MYDATA/test. There are several log files and the ROOT files are *.raw
 ```bash
-$ls SiR2_1.30/
-0_job0.raw                  macros                      sim_SiR2_1.30_0.txt.bosserr
-configure                   sim_SiR2_1.30_0.txt.boss    sim_SiR2_1.30_0.txt.bosslog
+@nam-mac:run_config nam $ ls $MYDATA/test
+0_job0.raw             configure              sim_test_0.txt.boss    sim_test_0.txt.bosslog sim_test_1.txt.bosserr
+1_job0.raw             macros                 sim_test_0.txt.bosserr sim_test_1.txt.boss    sim_test_1.txt.bosslog
 ```
