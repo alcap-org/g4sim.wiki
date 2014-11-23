@@ -3,9 +3,8 @@
   - run g4sim:
 ```g4sim```
   - choose a geometry from the ResetMisc menu, for example SiR2 geometry:
-![choose geo](https://raw.githubusercontent.com/alcap-org/g4sim/master/docs/gui_choose_geo.png "choose geo")  
-  - the button is defined in:
-```alcap/macros/common/gui.mac```
+![choose geo](https://github.com/alcap-org/g4sim/blob/master/docs/gui_choose_geo.png)
+  - the button is defined in: alcap/macros/common/gui.mac
 ```
 #
 # Run menu :
