@@ -1,4 +1,4 @@
-* Requirements: geant4 is compiled with Qt support
+* Requirements: compiled geant4 with Qt support
 * Procedure:
 
   - run g4sim:
