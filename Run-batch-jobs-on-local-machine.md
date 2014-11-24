@@ -16,7 +16,7 @@ run_configure
 500000                              -> number of events in each job
 ```
 
-The path for output should be defined by the environment variable: $MYDATA
+The path for outputs is defined in the environment variable: $MYDATA
 ```bash
 export MYDATA=alcap/output
 ```
