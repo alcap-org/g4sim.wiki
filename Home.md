@@ -41,7 +41,7 @@ To compile g4sim:
 In general, we will run our simulations in the alcap/ directory using Geant4 macros and configure files to define the geometry and input beam.
 
 The steps to run g4sim are:
-```
+```bash
 > source env.sh # If this is the first time running in this session
 > cd ../alcap
 > g4sim macros/test_run.mac
