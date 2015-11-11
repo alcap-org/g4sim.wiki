@@ -36,6 +36,7 @@ To compile g4sim:
 > cmake .
 > make
 ```
+somehow if the compiled g4sim binary and lib folder is not copied to the g4sim parent folder, one should copy them there. 
 
 ### Running a First Example
 In general, we will run our simulations in the alcap/ directory using Geant4 macros and configure files to define the geometry and input beam.
