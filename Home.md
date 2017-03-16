@@ -103,11 +103,11 @@ In the above example we used the configure file geometry_1217:
 which looks pretty simple, since all the geometry defintions are in ```subgeo_1217```. If you ever need to modify the geometry then look in subgeo_1217 and see [here](Geometry) for what everything means.
 
 ### Default Geometries and Generators
-The default geometry is geometry_1217 and the default generator is gen_mum_up (which generates muons upstream of the target). These are defined in ```env.sh```:
+The default geometry is geometry_1217(should be under the folder ```alcap/configure```) and the default generator is gen_mum_up (which generates muons upstream of the target). Other geometries are also present. These are defined in ```env.sh```:
 
 ```
 GENFILEROOT=gen/gen_mum_up
-GEOCARDROOT=geometry_1217
+GEOCARDROOT=geometry_R2013/archive/geometry_1217
 OUTCARDROOT=output/output_default
 ```
 
