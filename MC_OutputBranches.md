@@ -16,12 +16,18 @@ Here are the list of output branches and what they mean:
 ```
  M_nHits         = number of hits in entry(?)
  M_Ox            = x-position of post-step point [cm]
+ *M_local_Ox*
  M_Oy            = y-position of post-step point [cm]
+ *M_local_Oy*
  M_Oz            = z-position of post-step point [cm]
+ *M_local_Oz*
  M_Ot            = time of post-step point [ns]
  M_x             = x-position of pre-step point [cm]
+ *M_local_x*
  M_y             = y-position of pre-step point [cm]
+ *M_local_y*
  M_z             = z-position of pre-step point [cm]
+ *M_local_z*
  M_t             = time of pre-step point [ns]
  M_Opx           = x-momentum of post-step point [GeV]
  M_Opy           = y-momentum of post-step point [GeV]
@@ -30,8 +36,11 @@ Here are the list of output branches and what they mean:
  M_py            = y-momentum of pre-step point [GeV]
  M_pz            = z-momentum of pre-step point [GeV]
  M_ox            = x-position of origin [cm]
+ *M_local_ox*
  M_oy            = y-position of origin [cm]
+ *M_local_oy*
  M_oz            = z-position of origin [cm]
+ *M_local_oz*
  M_ot            = time of origin [ns]
  M_opx           = x-momentum of origin [GeV]
  M_opy           = y-momentum of origin [GeV]
@@ -49,6 +58,7 @@ Here are the list of output branches and what they mean:
  M_tid           = track ID
  M_pid           = particle ID
  M_particleName  = name of the particle
+ *M_charge*
  M_stopped       = ???
  M_stop_time     = ???
  run_num         = run number (the same for all entries in a run)
@@ -59,6 +69,9 @@ Here are the list of output branches and what they mean:
  ipy             = ???
  ipz             = ???
  weight          = weight of this event
+ *i_particleName*
+
+(Old branches which are no longer available)
  McTruth_nTracks = ???
  McTruth_pid     = particle ID
  McTruth_tid     = track ID
