@@ -31,3 +31,17 @@ g4sim
 #
 # ResetOut menu :
 ```
+
+If you are like me and had some problems initially with visualising the beam, check that this command is OK (no errors)
+
+    /vis/open OGL
+
+then create a viewer
+
+    /vis/viewer/create
+
+Now if you
+
+    /run/beamOn 1
+
+You should see tracks.
