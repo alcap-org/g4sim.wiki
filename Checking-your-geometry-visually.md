@@ -46,4 +46,4 @@ Now if you
 
 You should see tracks.
 
-![A single muon track entering from the right hitting SiT, the target and the back wall.](https://marie.npl.washington.edu/owncloud/remote.php/webdav/R2015/R2015b/MonteCarlo/particletrack.png)
+![A single muon track entering from the right hitting SiT, the target and the back wall.](https://github.com/alcap-org/g4sim/blob/master/docs/sample_particle_track.png)
