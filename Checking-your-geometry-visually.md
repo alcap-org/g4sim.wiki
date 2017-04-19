@@ -45,3 +45,5 @@ Now if you
     /run/beamOn 1
 
 You should see tracks.
+
+![https://marie.npl.washington.edu/owncloud/remote.php/webdav/R2015/R2015b/MonteCarlo/particletrack..png](A single muon track entering from the right hitting SiT, the target and the back wall.)
