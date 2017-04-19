@@ -29,7 +29,7 @@ Now, we will install a recent version of Geant4 so that we are all using the sam
 #### Notes for installation of version 4.10.03.p01 for MacOS 10.10.5 (Yosemite)
 This is in addition to the more obvious changes in the install-geant4.sh file where you just need to change `GEANT4_VERSION` to 4.10.03.p01.
 
-Modify the CMakeLists.txt
+Modify the `CMakeLists.txt`
 
     cmake_minimum_required(VERSION 3.3 FATAL_ERROR)
     if(POLICY CMP0042)
