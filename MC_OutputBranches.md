@@ -65,9 +65,9 @@ Here are the list of output branches and what they mean:
  evt_num         = event (AKA entry) number
  R0              = ???
  R1              = ???
- ipx             = ???
- ipy             = ???
- ipz             = ???
+ i_px             = ???
+ i_py             = ???
+ i_pz             = ???
  weight          = weight of this event
  i_particleName
 ```
