@@ -16,14 +16,14 @@ Here are the list of output branches and what they mean:
 ```
  M_nHits         = number of hits in entry(?)
  M_Ox            = x-position of post-step point [cm]
- M_local_Ox
+ M_local_Ox      = x-position local (volume) post-step point [cm]
  M_Oy            = y-position of post-step point [cm]
  M_local_Oy
  M_Oz            = z-position of post-step point [cm]
  M_local_Oz
  M_Ot            = time of post-step point [ns]
  M_x             = x-position of pre-step point [cm]
- M_local_x
+ M_local_x       = x-position local (volume) pre-step point [cm]
  M_y             = y-position of pre-step point [cm]
  M_local_y
  M_z             = z-position of pre-step point [cm]
