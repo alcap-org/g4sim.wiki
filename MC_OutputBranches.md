@@ -36,7 +36,7 @@ Here are the list of output branches and what they mean:
  M_py            = y-momentum of pre-step point [GeV]
  M_pz            = z-momentum of pre-step point [GeV]
  M_ox            = x-position of origin [cm]
- M_local_ox
+ M_local_ox      = x-position local (volume) of vertex
  M_oy            = y-position of origin [cm]
  M_local_oy
  M_oz            = z-position of origin [cm]
